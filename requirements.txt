@@ -1,0 +1,9 @@
+# Extraction
+pymupdf>=1.24
+python-pptx>=1.0
+python-docx>=1.1
+Pillow>=10.0
+# OCR (optional): needs the Tesseract program -> winget install UB-Mannheim.TesseractOCR
+pytesseract>=0.3.10
+# Fiches HTML/PDF (PDF via Chrome/Edge headless; weasyprint optional)
+markdown>=3.5

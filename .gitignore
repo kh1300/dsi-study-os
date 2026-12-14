@@ -1,0 +1,11 @@
+# Your own course material and personal progress stay on your PC
+cours/
+knowledge/
+fiches/
+exercices/
+quiz/
+tp-lab/
+progress/
+_selftest/
+__pycache__/
+*.pyc

@@ -1,0 +1,31 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(python scripts/*)",
+      "PowerShell(python scripts/*)",
+      "Bash(javac *)",
+      "Bash(java *)",
+      "Bash(php *)",
+      "Bash(node *)",
+      "Bash(bash tp-lab/*)",
+      "Read(./**)",
+      "Edit(./knowledge/**)",
+      "Edit(./fiches/**)",
+      "Edit(./exercices/**)",
+      "Edit(./quiz/**)",
+      "Edit(./tp-lab/**)",
+      "Edit(./progress/plan.md)",
+      "Edit(./progress/catchup.md)"
+    ],
+    "deny": [
+      "Edit(./cours/**)",
+      "Edit(./progress/progress.json)",
+      "Edit(./progress/review_queue.json)",
+      "mcp__classroom__upload_file",
+      "mcp__classroom__submit_assignment",
+      "mcp__classroom__reclaim_submission",
+      "mcp__classroom__submit_in_browser",
+      "mcp__classroom__reclaim_in_browser"
+    ]
+  }
+}

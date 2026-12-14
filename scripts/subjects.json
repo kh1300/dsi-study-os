@@ -1,0 +1,109 @@
+{
+  "student": {
+    "name": "Karim",
+    "classe": "DSI 2.2",
+    "etablissement": "ISET Sousse",
+    "semestre": 1,
+    "groupe": "Gr1"
+  },
+  "subjects": {
+    "lpic1": {
+      "title": "Préparation certification LPIC1",
+      "type": "system",
+      "modules": [
+        {"name": "Atelier préparation certification (LPIC1 TP)", "coef": 2.5, "kind": "TP"},
+        {"name": "Préparation certification LPIC1", "coef": 1.0, "kind": "Cours + TD"}
+      ]
+    },
+    "uml2": {
+      "title": "Modélisation Objet UML2",
+      "type": "theory",
+      "modules": [
+        {"name": "Modélisation Objet UML2", "coef": 2.0, "kind": "Cours + TD"}
+      ]
+    },
+    "poo": {
+      "title": "Programmation Objet",
+      "type": "code",
+      "modules": [
+        {"name": "Atelier Programmation Objet", "coef": 1.5, "kind": "TP"},
+        {"name": "Programmation Objet", "coef": 1.0, "kind": "Cours + TD"}
+      ]
+    },
+    "bd": {
+      "title": "Bases de Données",
+      "type": "data",
+      "modules": [
+        {"name": "Bases de Données", "coef": 1.0, "kind": "Cours + TD"},
+        {"name": "Atelier Base de Données", "coef": 1.0, "kind": "TP"}
+      ]
+    },
+    "web-serveur": {
+      "title": "Atelier Développement côté serveur",
+      "type": "code",
+      "modules": [
+        {"name": "Atelier Développement côté serveur", "coef": 1.0, "kind": "TP"}
+      ]
+    },
+    "framework-client": {
+      "title": "Atelier Framework côté client",
+      "type": "code",
+      "modules": [
+        {"name": "Atelier Framework côté client", "coef": 1.0, "kind": "TP"}
+      ]
+    },
+    "droit": {
+      "title": "Droit de l'information et propriétés intellectuelles",
+      "type": "theory",
+      "modules": [
+        {"name": "Droit de l'information et propriétés intellectuelles", "coef": 1.0, "kind": "Cours"}
+      ]
+    },
+    "english": {
+      "title": "High Tech English",
+      "type": "theory",
+      "modules": [
+        {"name": "High Tech English", "coef": 1.0, "kind": "Cours"}
+      ]
+    },
+    "communication": {
+      "title": "Communication en entreprise",
+      "type": "theory",
+      "modules": [
+        {"name": "Communication en entreprise", "coef": 1.0, "kind": "Cours"}
+      ]
+    }
+  },
+  "schedule_gr1": {
+    "lundi": [
+      {"slot": "S1", "matiere": "droit", "module": "Droit de l'information et propriétés intellectuelles", "kind": "Cours"},
+      {"slot": "S2", "matiere": "english", "module": "High Tech English", "kind": "Cours"}
+    ],
+    "mardi": [
+      {"slot": "S4", "matiere": "poo", "module": "Programmation Objet", "kind": "Cours"},
+      {"slot": "S5", "matiere": "web-serveur", "module": "Atelier Développement côté serveur", "kind": "TP"},
+      {"slot": "S6", "matiere": "poo", "module": "Atelier Programmation Objet", "kind": "TP"}
+    ],
+    "mercredi": [
+      {"slot": "S1", "matiere": "uml2", "module": "Modélisation Objet UML2", "kind": "Cours"},
+      {"slot": "S2", "matiere": "uml2", "module": "Modélisation Objet UML2", "kind": "Cours"},
+      {"slot": "S3", "matiere": "lpic1", "module": "Préparation certification LPIC1", "kind": "Cours"},
+      {"slot": "S4", "matiere": "poo", "module": "Atelier Programmation Objet", "kind": "TP"}
+    ],
+    "jeudi": [
+      {"slot": "S1", "matiere": "web-serveur", "module": "Atelier Développement côté serveur", "kind": "TP"},
+      {"slot": "S2", "matiere": "bd", "module": "Atelier Base de Données", "kind": "TP"},
+      {"slot": "S3", "matiere": "bd", "module": "Bases de Données", "kind": "Cours"},
+      {"slot": "S5", "matiere": "bd", "module": "Atelier Base de Données", "kind": "TP"}
+    ],
+    "vendredi": [
+      {"slot": "S1", "matiere": "lpic1", "module": "Atelier préparation certification (LPIC1 TP)", "kind": "TP"},
+      {"slot": "S2", "matiere": "framework-client", "module": "Atelier Framework côté client", "kind": "TP"},
+      {"slot": "S4", "matiere": "communication", "module": "Communication en entreprise", "kind": "Cours"},
+      {"slot": "S5", "matiere": "lpic1", "module": "Atelier préparation certification (LPIC1 TP)", "kind": "TP"},
+      {"slot": "S6", "matiere": "framework-client", "module": "Atelier Framework côté client", "kind": "TP"}
+    ],
+    "samedi": [],
+    "dimanche": []
+  }
+}
